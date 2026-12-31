@@ -1,92 +1,109 @@
-# QueueLens — Phase 5D: local intelligent queue management
-Universal physical/virtual queues for food courts, banks, universities, salons, retail and event service centres. React + Cloudflare Workers + SQLite-backed Durable Objects, event-driven queue lifecycle, realtime WebSockets, analytics and reproducible synthetic ML/optimization research. The prototype is local-only, not publicly deployed.
+# QueueLens
 
-## Run on your computer
-From the QueueLens directory in PowerShell:
+**Intelligent, real-time queue management for service businesses.**
 
-    npm ci
-    npm run preview:local
+[![Live pilot](https://img.shields.io/badge/Live-Cloudflare%20pilot-ef7d21)](https://queuelens-pilot.likithsai634.workers.dev)
+[![Open demo](https://img.shields.io/badge/Try-interactive%20demo-167b63)](https://queuelens-pilot.likithsai634.workers.dev/?demo=1)
+[![License](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
-Open http://127.0.0.1:8771. The preview uses the same Miniflare Workerd runtime, static assets and SQLite Durable Objects used in the direct Chromium run. For the existing validated dependency caches on this computer, use:
+QueueLens helps customers wait virtually rather than stand in line, helps staff coordinate service counters, and gives managers evidence to plan capacity. It is designed for food courts, banks, salons, universities, retail, government service desks and events.
 
-    .\scripts\start-preview.ps1
+**Status:** v1.0 bounded public pilot; HTTPS end-to-end workflow passed on 31 December 2026. Real-business efficacy has not been established. Workspace creation is invite-gated; the public sample is available without credentials.
 
-The included compiled React bundle is ready; preview binds only to loopback and saves data under .wrangler/local-preview-v5b. Stop with Ctrl+C. Keep the same port to preserve browser cookies and metadata. The normal npm run dev Wrangler path remains available, but separate-terminal browser connectivity was not independently verified in this managed environment. Preview startup printed ready at port 8771; the separate PowerShell HTTP request timed out. The actual direct Chromium test against a Miniflare endpoint succeeded.
+## Explore QueueLens in two minutes
 
-The Worker API defaults to disabled. Local commands set PHASE1A_LOCAL=1; never use this flag for public deployment. A separate HTTPS-only, invite-gated pilot release mode is implemented but not deployed or provider-validated. A pinned npm lockfile has been resolved offline from existing integrity-bearing metadata. Phase 6B preflight successfully installed dependencies; after pinning patched ws 8.23.4, npm audit reported zero known advisories. Build and focused release tests passed. Actual provider deployment remains blocked on account authentication. See docs/phase6a.md and docs/release-checklist.md.
+- **[Try the interactive demo](https://queuelens-pilot.likithsai634.workers.dev/?demo=1)** — isolated fictional sample; no account, code, or hosted allocation.
+- **[Open the live pilot](https://queuelens-pilot.likithsai634.workers.dev)** — customers join an invited operator's real workspace via its QR code/link.
+- **[Interviewer walkthrough](docs/portfolio.md)** — demo narrative, technical decisions, resume and interview evidence.
+- **[Reproduce the benchmarks](docs/benchmarks.md)** — source data, model selection, evaluation and limitations.
 
-## Try the product
-1. Create a business workspace; **save its private owner recovery code outside QueueLens** and use Open workspace to recover access. Prefer a test workspace before entering any real customer information.
-2. Configure services and counters, pause/resume intake, open/close idle counters, generate a public join link and QR.
-3. Invite a staff member with Team access. In a separate private browser profile, enter the one-time staff invitation; staff can issue walk-ins, call, start, complete, cancel and mark no-show but cannot see manager analytics/config.
-4. In another browser, open the public join link. Join without an account; recover in another tab or by saving a private ticket recovery code, monitor estimated wait and turn, cancel or start a new visit after terminal state. Keep page open: background notifications are not yet supported. QR localhost links work only on this machine; phones require reachable HTTPS later.
-5. Public display shows anonymous called/serving ticket numbers and counter. Owner Analytics provides event-based metrics/export and experimental Prediction Lab; Operations Lab shows synthetic staffing comparisons.
-6. If an action result is ambiguous after network loss, resolve the persisted pending action instead of issuing another ticket. Retrying uses the original operation key.
+## What users can do
 
-## Verification
-    npm run test:access
-    npm run test:browser
-    npm test
-    npm run test:analytics
+| Customer | Staff | Business manager |
+|---|---|---|
+| Join remotely via QR/link; monitor position and estimated wait | Issue walk-ins; call, recall, start and complete service | Configure services, counter skills, intake and staff |
+| Receive optional sound/browser alerts while the ticket page is connected | Handle cancellations, no-shows, requeues, transfers and breaks | Track waiting time, service time, utilization and pre-service exits |
+| Cancel or recover a visit using a private recovery code | Filter/search queues and see waiting age | Export data; explore prediction and counter-layout comparisons |
+| See anonymous ticket numbers on a public display | Work with role-limited access | Compare a proposed staffing plan without changing live operations |
 
-The browser suite uses an actual direct local Miniflare site where available, with explicitly reported intercept fallback. In the final 5B run, direct site and browser WebSocket passed. Node scripts support environment variables QL_MINIFLARE, QL_PLAYWRIGHT, QL_NODE_MODULES and PLAYWRIGHT_BROWSERS_PATH for existing installations. Playwright may require npx playwright install chromium after normal npm installation.
+Customer-facing ETA uses a configured workload baseline. Learned estimates are experimental, manager-only predictions; the platform does **not** silently replace the baseline with an unvalidated ML model.
 
-See docs/phase5b.md for evidence, limitations and access migration; docs/phase5a-audit.md for the original findings; docs/product-requirements-v1.md for release requirements and docs/reuse-register.md for reuse planning. Earlier research results and limitations below are historical and unchanged.
+## Architecture
 
-## Phase 6B - deployment preflight (not deployed)
-Clean npm ci succeeded before the audit remediation; npm install then applied the single ws 8.23.4 override. npm audit reported zero known vulnerabilities, build and release/access/staff tests passed using installed dependencies. Wrangler deployment dry-run succeeded. See docs/phase6b-runbook.md for the separate pilot configuration and remaining authentication, free-plan, live validation and soak gates. Never use the local release flag publicly.
+React and browser Web Workers provide the UI, analytics and what-if planner. A Cloudflare Worker serves static assets, validates requests and routes registered workspaces. Each workspace is a SQLite-backed Durable Object (DO), with persisted ticket state, transactional mutations, event history and WebSocket fan-out. A separate ReleaseGate DO bounds hosted registrations.
 
-## Phase 6A - release candidate
-- Controlled pilot workspace creation, public QR joining, explicit secure HTTPS release mode, API disabled by default.
-- Request / command validation, workspace routing allowlist, fixed-window rate limits, session caps, connection caps and bounded history; owner deletion and guest identity retention.
-- Short local 50-connection WebSocket smoke: 250 measured observations across five broadcasts, p95 52.2 ms. This is not a production SLA or a 30-minute soak test.
-- Production headers and local browser offline/reconnect check; previous Phase 5E SQLite state migration tested with existing sessions, event history, recovery and command replay.
-- `npm run test:release`; migration test accepts the extracted Phase 5E worker path. Do not publicly deploy until the remaining gates in docs/release-checklist.md are addressed.
+```mermaid
+flowchart LR
+    C["Customer / staff / manager / display"] -->|HTTPS| W["Cloudflare Worker"]
+    W -->|Static assets| C
+    W -->|Pilot allowlist| G["ReleaseGate DO"]
+    W -->|Scoped requests| Q["Workspace DO"]
+    Q --> S[("SQLite: tickets, events, sessions")]
+    Q -->|WebSocket updates| C
+    Q -->|Manager event pages| A["Browser replay / analytics"]
+    A --> X["CSV / replay JSON"]
+    A --> M["Experimental prediction"]
+    A --> P["Business planner Web Worker"]
+```
 
-## Phase 5E - customer-facing usability
-- On a live customer ticket, optionally enable browser notifications or sound. Keep the ticket page open and connected. Permission denial and unsupported devices fall back to the visible status. No closed-browser push, SMS or email delivery.
-- Owner share and public display offer downloadable black-and-white SVG QR codes (supported short join URLs, 106-byte encoder limit). Copy the public link if too long.
-- Try the interactive sample from the setup screen or `/?demo=1`. It is an isolated fictional walkthrough, not a live backend or real operations dataset.
-- Improved keyboard navigation, touch targets, responsive layout, status feedback and reduced-motion support.
-- Validation: `npm run test:usability` (requires Playwright browser and Python OpenCV + NumPy for QR decoding; optional QL_CHROME points to installed Chrome). See docs/phase5e.md for evidence and limitations.
+[Architecture and security decisions](docs/architecture.md) · [Event data contract](docs/data-pipeline.md)
 
-## Phase 2 additions
-Manager navigation now includes **Analytics**, with a revision-pinned event pipeline, historical wait/service metrics, activity charts, service breakdown, observed counter utilization, pre-service exit proxy, and data quality. Export event/ticket/ETA feature/demand CSV and full replay JSON. Data contract, definitions, migration, reproducibility and verified checks: docs/data-pipeline.md.
-The examples/local-qa folder contains a tiny local QA snapshot and its deterministic exports; these are not real-world training data. Reproduce with node scripts/replay.mjs examples/local-qa/snapshot.json data/exports 1.
-Run npm run test:analytics for deterministic and real-runtime analytics checks; npm run test:analytics:browser for the separate browser test. Phase 1B acceptance remains available through npm test. Optional migration check: node tests/analytics-migration.mjs path/to/extracted/phase1b/worker.mjs.
+## Evidence, not marketing claims
 
-## Phase 3A additions
-Reproducible offline discrete-event simulation (46 independent synthetic runs), leakage-aware chronological/scenario-family partitions, ETA and demand features and six baseline methods. See docs/phase3a.md and data/synthetic-v1/baselines.json for actual results and limitations. No model is trained or connected to the live ETA yet.
+| Result | Evidence and scope |
+|---|---|
+| ETA prediction | Depth-3 boosted-tree model: **104.79 s MAE** vs queue-depth baseline **149.37 s**; **29.84% lower** on 3,532 eligible ETA labels in 30 independent simulated audit runs |
+| Demand prediction | Learned candidate **1.428** vs rolling-four baseline **1.305** MAE (joins/service/15 min); ML failed its gate; retain baseline |
+| Staffing experiment | 1,050 simulated policy runs, 15 scenarios; equal-staffing changes passed in 6/15; allowing a fourth counter passed in 14/15 |
+| Local realtime | 50 simultaneous connections, 250 observations, p95 52.2 ms (separate preflight run: 96.8 ms); short local smoke only |
+| Hosted realtime | **218 ms**, one observed end-to-end call update over live HTTPS WebSocket; not p95, not a load test |
 
-    python research/simulate.py --out data/synthetic-v1
-    node research/extract.mjs data/synthetic-v1
-    python research/baselines.py --out data/synthetic-v1
+Every prediction and staffing result above is **synthetic**. Wait labels are conditional on service starting; demand is admitted joins, not latent demand. See [evaluation details and reproduction](docs/benchmarks.md) and [live validation record](docs/live-validation.md).
 
-The corpus is explicitly SIMULATED; use the included feature allowlists and do not train on identifiers, outcomes, or inaccessible simulation parameters.
+## Run locally
 
-## Phase 3B additions
-Offline NumPy regression/boosting comparison, train-only preprocessing, validation-locked selection, 30-run fresh independent audit, JSON models and portable JS inference. Manager Analytics includes experimental Prediction Lab with join-time ETA and current-bucket demand forecast. Public customer ETA is intentionally unchanged. The synthetic ETA research candidate passed its predefined gate; demand rolling average remains preferred. See docs/phase3b.md, research/protocol-3b.md and data/ml-v1/evaluation.json for actual results, guard coverage, leakage controls and limitations. Reproduce using the exact instructions in phase3b.md (model training requires NumPy; inference does not).
+Requirements: Node.js 24 (tested), npm. Python 3.12 is needed only for research and some optional tests.
 
-## Phase 4 additions
-Manager Operations Lab with snapshot-based bottleneck signals, a reproducible precomputed 15-scenario staffing comparison grid, five counter layouts, matched planning/audit simulations (1,050 policy runs), evidence gates, staffing/service-level trade-offs, and comparison JSON export. All scenarios are explicitly synthetic; no automatic operational changes. See docs/phase4.md and research/protocol-4.md. Run node tests/operations.mjs and node tests/operations-browser.mjs for focused checks. Phase 5 remains production security, normal connectivity/dependencies, performance and deployment.
-
-## Phase 5A — product audit
-See [audit findings](docs/phase5a-audit.md), [diagnostic evidence](docs/phase5a-probe-results.json), [v1 release requirements](docs/product-requirements-v1.md), and [reuse register](docs/reuse-register.md). This checkpoint is audit-only; product gaps are not implemented fixes. Not production-ready; revised product completion estimate 70%.
-
-## Phase 5B — durable local product access
-**Current local entry point (verified Miniflare path):**
 ```powershell
-npm install
+git clone https://github.com/likith4sai/QueueLens.git
+cd QueueLens
+npm ci
 npm run preview:local
 ```
-Open http://127.0.0.1:8771. If the validated existing runtime/frontend dependency caches are available on this computer, use .\scripts\start-preview.ps1 with the included built frontend instead. Preview uses separate durable state. Save the owner recovery code during setup; reopen using that code if cookies expire. Invite staff through Team access; customers use a public QR/link, then save a private recovery code if desired. Public links never contain access codes.
 
-The previous Phase 1B verification and limitations above describe historical milestones, not the current access behavior. For current evidence, limitations and migration, see [Phase 5B](docs/phase5b.md). Run npm run test:access and npm run test:browser for the new secure access path; npm test retains legacy fixture regression. No public deployment yet.
+Open http://127.0.0.1:8771. This loopback preview uses Miniflare/workerd and persistent local SQLite DO state. Stop with Ctrl+C. Create a local workspace, save the private owner recovery code, set up counters and services, then share a join link in another browser profile. QR codes pointing to localhost are not reachable by phones on other devices.
 
-## Phase 5C — business and staff operations
-Current local milestone includes service admission controls, staff recall, requeue/transfer to queue tail, staff breaks with finish-current behavior, queue search/filter/waiting age, owner onboarding, assisted quick check-in and printable QR signs. Original ticket identity retained; v3 exception events replay with v1/v2; exception visits excluded from ordinary ETA ML labels. Run npm run test:staff and npm run test:staff:browser. See docs/phase5c.md for evidence and remaining limits.
+### Focused checks
 
+```powershell
+npm run test:access
+npm run test:analytics
+npm run test:prediction
+npm run test:staff
+npm run test:live -- --self-test
+```
 
-## Phase 5D — business-specific planning
-Operations Lab now defaults to the editable business planner. Generate matched simulated cohorts locally in a Web Worker, compare your workspace's enabled services/counter skills against alternatives, change demand/service/patience/shift assumptions, optionally use recorded admitted-arrival averages, view denominators and export results. Advanced research benchmarks remain separate. Run npm run test:planner (Python + Node) and npm run test:planner:browser. See docs/phase5d.md for protocol, evidence, and limitations. No production staffing change or deployment.
+The last command is a **local** regression for the live harness; it never allocates a hosted workspace. Browser suites may require `npx playwright install chromium` or an installed Chrome path. See `package.json` for additional tests and [benchmark reproduction](docs/benchmarks.md) for Python research.
 
+## Project layout
+
+| Path | Purpose |
+|---|---|
+| `src/` | Worker, workspace/access logic, event replay, prediction and planning engines |
+| `web/`, `public/` | React components, browser worker and static build |
+| `research/` | Discrete-event simulation, extraction, baselines, model fitting and policy experiments |
+| `data/` | Versioned simulated corpora, predictions, models, results and integrity manifests |
+| `tests/` | API, browser, analytics, research parity, release and live smoke tests |
+| `docs/` | Design decisions, historical evidence, limitations and deployment runbook |
+
+## Release boundary
+
+The hosted service is a bounded, invite-only **pilot**, not unrestricted SaaS. Creation requires a private operator code and is capped at 12 lifetime workspace allocations (deletion does not restore an allocation). Customers do not need that creation code. No paid API or GPU dependency; hosting remains subject to provider limits and account usage.
+
+Do not put personal information in ticket labels. Owner deletion is logical, not a promise to erase provider backups or previously exported files. Browser-closed push, verified mobile physical scans, production soak, real operator validation and ongoing quota monitoring remain open. The original failed live test may have left an unrecoverable synthetic workspace. See [release checklist](docs/release-checklist.md), [deployment runbook](docs/phase6b-runbook.md) and [release notes](docs/release-v1.0.md).
+
+## Attribution
+
+QueueLens is MIT-licensed; bundled dependency notices are in [licenses/](licenses/). React, Cloudflare Workers/workerd/Miniflare, esbuild, Playwright, Python and NumPy support the project. The application workflow, event transformations, simulator, prediction comparison and staffing planner are project contributions. [Reuse register](docs/reuse-register.md) records functional references and candidate libraries, not wholesale imported competitor source.
+
+Historical phase documents preserve the conditions and evidence at their respective checkpoints; the README and release record describe the current status.
