@@ -1,0 +1,102 @@
+{
+  "summary": {
+    "arrivals": 3,
+    "started": 2,
+    "completed": 2,
+    "cancelled": 0,
+    "no_show": 1,
+    "pending": 0,
+    "abandoned": 1,
+    "resolved": 3,
+    "abandonment_proxy": 0.3333333333333333,
+    "mean_wait_seconds": 0.04,
+    "p50_wait_seconds": 0.033,
+    "p90_wait_seconds": 0.047,
+    "mean_service_seconds": 0.0195,
+    "wait_samples": 2,
+    "service_samples": 2,
+    "sla_samples": 2,
+    "sla_met": 2
+  },
+  "byService": [
+    {
+      "service_id": 1,
+      "name": "Student services",
+      "arrivals": 2,
+      "started": 1,
+      "completed": 1,
+      "mean_wait_seconds": 0.047,
+      "mean_service_seconds": 0.023
+    },
+    {
+      "service_id": 2,
+      "name": "Admissions",
+      "arrivals": 1,
+      "started": 1,
+      "completed": 1,
+      "mean_wait_seconds": 0.033,
+      "mean_service_seconds": 0.016
+    },
+    {
+      "service_id": 3,
+      "name": "Documents",
+      "arrivals": 0,
+      "started": 0,
+      "completed": 0,
+      "mean_wait_seconds": null,
+      "mean_service_seconds": null
+    }
+  ],
+  "counters": [
+    {
+      "counter_id": 1,
+      "name": "Counter 1",
+      "enabled_ms": 1865,
+      "service_ms": 39,
+      "reserved_ms": 56,
+      "enabled_seconds": 1.865,
+      "service_seconds": 0.039,
+      "reserved_seconds": 0.056,
+      "utilization": 0.02091152815013405
+    },
+    {
+      "counter_id": 2,
+      "name": "Counter 2",
+      "enabled_ms": 1865,
+      "service_ms": 0,
+      "reserved_ms": 0,
+      "enabled_seconds": 1.865,
+      "service_seconds": 0,
+      "reserved_seconds": 0,
+      "utilization": 0
+    }
+  ],
+  "trend": [
+    {
+      "start": "2026-12-31T01:00:00.000Z",
+      "arrivals": 3,
+      "completed": 2
+    }
+  ],
+  "quality": {
+    "schema_versions": [
+      2
+    ],
+    "record_count": 12,
+    "duplicates_removed": 0,
+    "legacy_events": 0,
+    "joins_without_configuration": 0,
+    "configuration_observed_since": "2026-12-31T01:13:13.303Z",
+    "observation_since": "2026-12-31T01:13:13.303Z",
+    "ml_rows": 2,
+    "joins_in_window": 3,
+    "unlabeled_joins": 1,
+    "ml_excluded_no_config": 0
+  },
+  "from": "2026-12-30T01:13:15.168Z",
+  "as_of": "2026-12-31T01:13:15.168Z",
+  "until": 12,
+  "days": 1,
+  "dataset_kind": "LOCAL_DEMO",
+  "workspace_id": "410ab656-f708-4e6c-881c-ea3ae8d8f93c"
+}

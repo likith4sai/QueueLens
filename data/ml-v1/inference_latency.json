@@ -1,0 +1,20 @@
+{
+  "scope": "Local Node.js single-process pure prediction, warmed batch mean; excludes replay/network/DOM",
+  "node": "v24.16.0",
+  "platform": "win32",
+  "arch": "x64",
+  "parity_rows": 384,
+  "max_absolute_difference": 7.105427357601002e-15,
+  "timing": {
+    "eta": {
+      "calls": 20000,
+      "total_ms": 132.96009999999998,
+      "mean_ms": 0.006648004999999999
+    },
+    "demand": {
+      "calls": 20000,
+      "total_ms": 25.76649999999995,
+      "mean_ms": 0.0012883249999999975
+    }
+  }
+}

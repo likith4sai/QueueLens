@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "demand_predictions.csv": "3e09a75f908376c0cba78bb3570eff87d15ddf09c69b166be362e86f5a8e879d",
+    "eta_predictions.csv": "7c849de5ae9fae48fb2e389cc0c2eebcc4381f2169ded65ae57686712876c1c8",
+    "evaluation.json": "0f18233c199a9a63c178cb1c88ea0a349d1c1df494baf99018d09ee7937a1f45",
+    "inference_latency.json": "bb19853a256c5daf06d396b60f630b0d3355c5189b7bddcda7c986763d123275",
+    "models.json": "5c1830b59fd1a0d116c3daceb6ec65f8b1a7563ea0f0b47dd457348d90199055",
+    "parity.json": "88e9b7aec6f422e6748bed0c2dbd8df8a303823e20c17d1f8f9ceb0809185acf",
+    "policy_diagnostics.json": "298f7a03711f3afb2d968f83d28455a4fd7553f6f0003be2a11660a5857e0ec9",
+    "selection.json": "27c0b4bae64a001352d9074daf2ca2be3262cd579ad918ff5b2d919d1ec722fd",
+    "summary.json": "b5cbaf58fc6417105d1a8471879571edda0737e6cf3a3b2ac981830233c908da"
+  }
+}

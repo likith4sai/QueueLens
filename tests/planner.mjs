@@ -1,0 +1,26 @@
+import assert from "node:assert/strict";
+import {spawnSync} from "node:child_process";
+import {comparePlan,validatePlan,replay,generateJobs,MIN,applyAdmissionHistory} from "../src/planner.mjs";
+const plan={hours:2,replicates:6,seed:551001,cv:.5,noShow:5,services:[{id:1,name:"Pickup",rate:20,minutes:4,target:10,patience:20},{id:2,name:"Orders",rate:15,minutes:6,target:15,patience:25}],baseline:[{name:"A",skills:[1]},{name:"B",skills:[2]}],alternative:[{name:"A",skills:[1,2]},{name:"B",skills:[1,2]},{name:"C",skills:[1,2]}]};
+const jobs=generateJobs(plan,plan.seed);assert.deepEqual(jobs,generateJobs(plan,plan.seed));assert.ok(jobs.length>0);
+const cases=[{plan,layout:plan.baseline,jobs},{plan,layout:plan.alternative,jobs}];
+const p={...plan,hours:1,services:[{id:1,name:"One",rate:1,minutes:5,target:8,patience:20}]};
+const fixture=[{id:1,at:0,service:1,duration:5*MIN,patience:null,delay:0,noShow:false},{id:2,at:MIN,service:1,duration:5*MIN,patience:null,delay:0,noShow:false},{id:3,at:2*MIN,service:1,duration:5*MIN,patience:null,delay:0,noShow:false}];const lay=[{name:"C",skills:[1]}];
+cases.push({plan:p,layout:lay,jobs:fixture});
+const exact=replay(p,lay,fixture);assert.deepEqual(exact.waits,[0,4,8]);assert.equal(exact.met,3);assert.equal(exact.counts.COMPLETED,3);
+const fixture2=[{id:1,at:0,service:1,duration:10*MIN,patience:null,delay:0,noShow:false},{id:2,at:MIN,service:1,duration:MIN,patience:9*MIN,delay:0,noShow:false},{id:3,at:11*MIN,service:1,duration:MIN,patience:null,delay:MIN,noShow:true},{id:4,at:59*MIN,service:1,duration:5*MIN,patience:null,delay:0,noShow:false}];
+cases.push({plan:p,layout:lay,jobs:fixture2});
+const traced=replay(p,lay,fixture2);assert.equal(traced.counts.CANCELLED,1);assert.equal(traced.counts.NO_SHOW,1);assert.equal(traced.counts.IN_SERVICE,1);
+const py=spawnSync(process.env.QL_PYTHON??"python",["tests/planner-parity.py"],{input:JSON.stringify(cases),encoding:"utf8",maxBuffer:8*1024*1024});assert.equal(py.status,0,py.stderr);
+const expected=JSON.parse(py.stdout);for(const [i,c] of cases.entries())assert.deepEqual(replay(c.plan,c.layout,c.jobs).tickets,expected[i]);
+console.log("PASS Python QueueSim exact ticket-level parity:",cases.length,"fixed-cohort layout runs,",expected.reduce((n,r)=>n+r.length,0),"ticket outcomes; deterministic timing/tie order.");
+const result=comparePlan(plan);assert.deepEqual(result,comparePlan(plan));assert.equal(result.baseline.attempts,result.alternative.attempts);assert.equal(result.baseline.attempts,result.paired.reduce((n,r)=>n+r.attempts,0));
+for(const r of [result.baseline,result.alternative]){assert.equal(r.attempts,r.blocked+Object.values(r.counts).reduce((a,b)=>a+b,0));assert.ok(r.utilization>=0&&r.utilization<=1)}
+const identical=comparePlan({...plan,alternative:plan.baseline});assert.deepEqual(identical.baseline,identical.alternative);assert.deepEqual(identical.deltaRange,[0,0]);
+const empty=replay(p,[],fixture);assert.equal(empty.blocked,3);assert.equal(empty.joined,0);assert.equal(empty.blockedNoCounter,3);
+const full=replay(p,lay,Array.from({length:201},(_,i)=>({id:i+1,at:0,service:1,duration:5*MIN,patience:null,delay:0,noShow:false})));assert.equal(full.blockedCapacity,1);assert.equal(full.joined,200);
+const history=applyAdmissionHistory(plan,{demand:[1,2,3,4].map(arrivals=>({service_id:1,arrivals}))},{until:9,as_of:"2026-12-31T00:00:00.000Z"});assert.equal(history.services[0].rate,10);assert.equal(history.services[1].rate,15);assert.equal(history.history.revision,9);
+assert.throws(()=>validatePlan({...plan,replicates:13}));assert.throws(()=>validatePlan({...plan,services:plan.services.map(s=>({...s,rate:0}))}));assert.throws(()=>validatePlan({...plan,services:plan.services.map(s=>({...s,rate:121}))}));assert.throws(()=>validatePlan({...plan,alternative:[{name:"Bad",skills:[999]}]}));
+console.log("PASS matched cohorts, conservation, blocked attempts, repeatability, identical comparison, parameter guards, zero-capacity and hand-calculated waits.");
+const high={...plan,hours:6,replicates:12,services:plan.services.map(s=>({...s,rate:120})),baseline:plan.baseline,alternative:plan.alternative};
+const start=performance.now(),h=comparePlan(high);console.log("Bounded high-demand Node run:",h.baseline.attempts,"attempts per layout across 12 matched runs;",Math.round(performance.now()-start),"ms (local measurement, not SLA).");

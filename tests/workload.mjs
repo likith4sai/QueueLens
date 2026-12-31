@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {workloadEstimate} from '../src/workload.mjs';
+const service=(id,minutes)=>[id,{minutes}];
+const counter=(id,ids)=>[id,{id,enabled:1,service_ids:ids}];
+const cfg={services:new Map([service(1,8),service(2,4)]),counters:new Map([counter(1,[1]),counter(2,[2])])};
+const now=Date.parse("2026-01-05T09:05:00Z");
+const empty=new Map();
+assert.deepEqual(workloadEstimate(cfg,empty,empty,1,now),{wait:0,remaining:0});
+const busy=new Map([[1,{service_id:1,status:"IN_SERVICE",started_at:"2026-01-05T09:00:00Z"}]]);
+assert.deepEqual(workloadEstimate(cfg,empty,busy,1,now),{wait:3,remaining:3});
+assert.equal(workloadEstimate(cfg,new Map([[2,{service_id:2}],[3,{service_id:1}]]),busy,1,now).wait,11);
+assert.equal(workloadEstimate(cfg,new Map([[2,{service_id:2}]]),empty,1,now).wait,0);
+assert.deepEqual(workloadEstimate(cfg,empty,busy,3,now),{wait:null,remaining:null});
+console.log("Workload baseline: five deterministic checks passed.");

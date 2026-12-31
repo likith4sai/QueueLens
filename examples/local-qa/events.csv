@@ -1,0 +1,13 @@
+dataset_kind,workspace_id,revision,schema_version,type,actor,ticket,counter,service,at,detail
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","1","2","CONFIG_SNAPSHOT","system",,,,"2026-12-31T01:13:13.303Z","{""accepting"":true,""services"":[{""id"":1,""name"":""Student services"",""minutes"":5,""target"":15,""enabled"":1},{""id"":2,""name"":""Admissions"",""minutes"":5,""target"":15,""enabled"":1},{""id"":3,""name"":""Documents"",""minutes"":5,""target"":15,""enabled"":1}],""counters"":[{""id"":1,""name"":""Counter 1"",""service_ids"":[1,2,3],""enabled"":1},{""id"":2,""name"":""Counter 2"",""service_ids"":[1,2,3],""enabled"":1}]}"
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","2","2","JOIN","staff","1",,"1","2026-12-31T01:13:13.368Z","{""source"":""WALK_IN""}"
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","3","2","CALL","staff","1","1","1","2026-12-31T01:13:13.388Z",
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","4","2","START","staff","1","1","1","2026-12-31T01:13:13.415Z",
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","5","2","COMPLETE","staff","1","1","1","2026-12-31T01:13:13.438Z",
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","6","2","JOIN","staff","2",,"2","2026-12-31T01:13:13.460Z","{""source"":""WALK_IN""}"
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","7","2","CALL","staff","2","1","2","2026-12-31T01:13:13.478Z",
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","8","2","START","staff","2","1","2","2026-12-31T01:13:13.493Z",
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","9","2","COMPLETE","staff","2","1","2","2026-12-31T01:13:13.509Z",
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","10","2","JOIN","staff","3",,"1","2026-12-31T01:13:13.525Z","{""source"":""WALK_IN""}"
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","11","2","CALL","staff","3","1","1","2026-12-31T01:13:13.539Z",
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","12","2","NO_SHOW","staff","3","1","1","2026-12-31T01:13:13.553Z",

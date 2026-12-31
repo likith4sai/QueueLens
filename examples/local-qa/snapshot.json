@@ -1,0 +1,140 @@
+{
+  "dataset_kind": "LOCAL_DEMO",
+  "workspace_id": "410ab656-f708-4e6c-881c-ea3ae8d8f93c",
+  "until": 12,
+  "as_of": "2026-12-31T01:13:15.168Z",
+  "events": [
+    {
+      "revision": 1,
+      "type": "CONFIG_SNAPSHOT",
+      "actor": "system",
+      "ticket": null,
+      "counter": null,
+      "service": null,
+      "at": "2026-12-31T01:13:13.303Z",
+      "detail": "{\"accepting\":true,\"services\":[{\"id\":1,\"name\":\"Student services\",\"minutes\":5,\"target\":15,\"enabled\":1},{\"id\":2,\"name\":\"Admissions\",\"minutes\":5,\"target\":15,\"enabled\":1},{\"id\":3,\"name\":\"Documents\",\"minutes\":5,\"target\":15,\"enabled\":1}],\"counters\":[{\"id\":1,\"name\":\"Counter 1\",\"service_ids\":[1,2,3],\"enabled\":1},{\"id\":2,\"name\":\"Counter 2\",\"service_ids\":[1,2,3],\"enabled\":1}]}",
+      "schema_version": 2
+    },
+    {
+      "revision": 2,
+      "type": "JOIN",
+      "actor": "staff",
+      "ticket": 1,
+      "counter": null,
+      "service": 1,
+      "at": "2026-12-31T01:13:13.368Z",
+      "detail": "{\"source\":\"WALK_IN\"}",
+      "schema_version": 2
+    },
+    {
+      "revision": 3,
+      "type": "CALL",
+      "actor": "staff",
+      "ticket": 1,
+      "counter": 1,
+      "service": 1,
+      "at": "2026-12-31T01:13:13.388Z",
+      "detail": null,
+      "schema_version": 2
+    },
+    {
+      "revision": 4,
+      "type": "START",
+      "actor": "staff",
+      "ticket": 1,
+      "counter": 1,
+      "service": 1,
+      "at": "2026-12-31T01:13:13.415Z",
+      "detail": null,
+      "schema_version": 2
+    },
+    {
+      "revision": 5,
+      "type": "COMPLETE",
+      "actor": "staff",
+      "ticket": 1,
+      "counter": 1,
+      "service": 1,
+      "at": "2026-12-31T01:13:13.438Z",
+      "detail": null,
+      "schema_version": 2
+    },
+    {
+      "revision": 6,
+      "type": "JOIN",
+      "actor": "staff",
+      "ticket": 2,
+      "counter": null,
+      "service": 2,
+      "at": "2026-12-31T01:13:13.460Z",
+      "detail": "{\"source\":\"WALK_IN\"}",
+      "schema_version": 2
+    },
+    {
+      "revision": 7,
+      "type": "CALL",
+      "actor": "staff",
+      "ticket": 2,
+      "counter": 1,
+      "service": 2,
+      "at": "2026-12-31T01:13:13.478Z",
+      "detail": null,
+      "schema_version": 2
+    },
+    {
+      "revision": 8,
+      "type": "START",
+      "actor": "staff",
+      "ticket": 2,
+      "counter": 1,
+      "service": 2,
+      "at": "2026-12-31T01:13:13.493Z",
+      "detail": null,
+      "schema_version": 2
+    },
+    {
+      "revision": 9,
+      "type": "COMPLETE",
+      "actor": "staff",
+      "ticket": 2,
+      "counter": 1,
+      "service": 2,
+      "at": "2026-12-31T01:13:13.509Z",
+      "detail": null,
+      "schema_version": 2
+    },
+    {
+      "revision": 10,
+      "type": "JOIN",
+      "actor": "staff",
+      "ticket": 3,
+      "counter": null,
+      "service": 1,
+      "at": "2026-12-31T01:13:13.525Z",
+      "detail": "{\"source\":\"WALK_IN\"}",
+      "schema_version": 2
+    },
+    {
+      "revision": 11,
+      "type": "CALL",
+      "actor": "staff",
+      "ticket": 3,
+      "counter": 1,
+      "service": 1,
+      "at": "2026-12-31T01:13:13.539Z",
+      "detail": null,
+      "schema_version": 2
+    },
+    {
+      "revision": 12,
+      "type": "NO_SHOW",
+      "actor": "staff",
+      "ticket": 3,
+      "counter": 1,
+      "service": 1,
+      "at": "2026-12-31T01:13:13.553Z",
+      "detail": null,
+      "schema_version": 2
+    }
+  ]
+}

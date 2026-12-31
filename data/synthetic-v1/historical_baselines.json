@@ -1,0 +1,3647 @@
+{
+  "fit_split": "train",
+  "eta_min_group": 15,
+  "demand_min_group": 3,
+  "eta": [
+    {
+      "key": [
+        "domain_service",
+        "bank",
+        "1"
+      ],
+      "median": 44.033,
+      "n": 298
+    },
+    {
+      "key": [
+        "domain_service",
+        "bank",
+        "2"
+      ],
+      "median": 117.52250000000001,
+      "n": 186
+    },
+    {
+      "key": [
+        "domain_service",
+        "bank",
+        "3"
+      ],
+      "median": 121.525,
+      "n": 153
+    },
+    {
+      "key": [
+        "domain_service",
+        "campus",
+        "1"
+      ],
+      "median": 29.166,
+      "n": 293
+    },
+    {
+      "key": [
+        "domain_service",
+        "campus",
+        "2"
+      ],
+      "median": 83.111,
+      "n": 174
+    },
+    {
+      "key": [
+        "domain_service",
+        "campus",
+        "3"
+      ],
+      "median": 82.4615,
+      "n": 164
+    },
+    {
+      "key": [
+        "domain_service",
+        "food",
+        "1"
+      ],
+      "median": 26.16,
+      "n": 425
+    },
+    {
+      "key": [
+        "domain_service",
+        "food",
+        "2"
+      ],
+      "median": 58.494,
+      "n": 320
+    },
+    {
+      "key": [
+        "domain_service",
+        "food",
+        "3"
+      ],
+      "median": 74.53200000000001,
+      "n": 134
+    },
+    {
+      "key": [
+        "domain_service",
+        "salon",
+        "1"
+      ],
+      "median": 64.417,
+      "n": 134
+    },
+    {
+      "key": [
+        "domain_service",
+        "salon",
+        "2"
+      ],
+      "median": 23.942,
+      "n": 63
+    },
+    {
+      "key": [
+        "domain_service",
+        "salon",
+        "3"
+      ],
+      "median": 24.8075,
+      "n": 36
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "bank",
+        "1",
+        "2"
+      ],
+      "median": 106.70949999999999,
+      "n": 162
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "bank",
+        "1",
+        "3"
+      ],
+      "median": 27.7825,
+      "n": 136
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "bank",
+        "2",
+        "2"
+      ],
+      "median": 85.29,
+      "n": 96
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "bank",
+        "2",
+        "3"
+      ],
+      "median": 204.7875,
+      "n": 90
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "bank",
+        "3",
+        "2"
+      ],
+      "median": 70.067,
+      "n": 77
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "bank",
+        "3",
+        "3"
+      ],
+      "median": 215.56400000000002,
+      "n": 76
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "campus",
+        "1",
+        "2"
+      ],
+      "median": 39.977000000000004,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "campus",
+        "1",
+        "3"
+      ],
+      "median": 28.084,
+      "n": 149
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "campus",
+        "2",
+        "2"
+      ],
+      "median": 77.053,
+      "n": 82
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "campus",
+        "2",
+        "3"
+      ],
+      "median": 83.111,
+      "n": 92
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "campus",
+        "3",
+        "2"
+      ],
+      "median": 74.635,
+      "n": 91
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "campus",
+        "3",
+        "3"
+      ],
+      "median": 125.929,
+      "n": 73
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "food",
+        "1",
+        "2"
+      ],
+      "median": 26.475,
+      "n": 215
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "food",
+        "1",
+        "3"
+      ],
+      "median": 25.606,
+      "n": 210
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "food",
+        "2",
+        "2"
+      ],
+      "median": 91.026,
+      "n": 165
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "food",
+        "2",
+        "3"
+      ],
+      "median": 35.161,
+      "n": 155
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "food",
+        "3",
+        "2"
+      ],
+      "median": 78.64250000000001,
+      "n": 72
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "food",
+        "3",
+        "3"
+      ],
+      "median": 67.412,
+      "n": 62
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "salon",
+        "1",
+        "2"
+      ],
+      "median": 25.7885,
+      "n": 72
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "salon",
+        "1",
+        "3"
+      ],
+      "median": 273.2815,
+      "n": 62
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "salon",
+        "2",
+        "2"
+      ],
+      "median": 22.521,
+      "n": 33
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "salon",
+        "2",
+        "3"
+      ],
+      "median": 63.184,
+      "n": 30
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "salon",
+        "3",
+        "2"
+      ],
+      "median": 16.189,
+      "n": 14
+    },
+    {
+      "key": [
+        "domain_service_daypart",
+        "salon",
+        "3",
+        "3"
+      ],
+      "median": 260.70550000000003,
+      "n": 22
+    },
+    {
+      "key": [
+        "global"
+      ],
+      "median": 40.1465,
+      "n": 2380
+    }
+  ],
+  "demand": [
+    {
+      "key": [
+        "domain_service",
+        "bank",
+        "1"
+      ],
+      "median": 2.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "bank",
+        "2"
+      ],
+      "median": 1.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "bank",
+        "3"
+      ],
+      "median": 1.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "campus",
+        "1"
+      ],
+      "median": 2.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "campus",
+        "2"
+      ],
+      "median": 1.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "campus",
+        "3"
+      ],
+      "median": 1.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "food",
+        "1"
+      ],
+      "median": 3.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "food",
+        "2"
+      ],
+      "median": 2.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "food",
+        "3"
+      ],
+      "median": 1.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "salon",
+        "1"
+      ],
+      "median": 1.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "salon",
+        "2"
+      ],
+      "median": 0.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service",
+        "salon",
+        "3"
+      ],
+      "median": 0.0,
+      "n": 144
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "10",
+        "0"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "10",
+        "15"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "10",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "10",
+        "45"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "11",
+        "0"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "11",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "11",
+        "30"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "11",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "12",
+        "0"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "12",
+        "15"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "12",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "12",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "13",
+        "0"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "13",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "13",
+        "30"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "13",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "14",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "14",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "14",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "14",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "9",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "9",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "9",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "1",
+        "9",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "10",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "10",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "10",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "10",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "11",
+        "0"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "11",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "11",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "11",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "12",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "12",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "12",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "12",
+        "45"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "13",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "13",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "13",
+        "30"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "13",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "14",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "14",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "14",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "14",
+        "45"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "9",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "9",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "9",
+        "30"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "2",
+        "9",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "10",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "10",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "10",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "10",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "11",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "11",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "11",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "11",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "12",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "12",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "12",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "12",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "13",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "13",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "13",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "13",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "14",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "14",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "14",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "14",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "9",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "9",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "9",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "bank",
+        "3",
+        "9",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "10",
+        "0"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "10",
+        "15"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "10",
+        "30"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "10",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "11",
+        "0"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "11",
+        "15"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "11",
+        "30"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "11",
+        "45"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "12",
+        "0"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "12",
+        "15"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "12",
+        "30"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "12",
+        "45"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "13",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "13",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "13",
+        "30"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "13",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "14",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "14",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "14",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "14",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "9",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "9",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "9",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "1",
+        "9",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "10",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "10",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "10",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "10",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "11",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "11",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "11",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "11",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "12",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "12",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "12",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "12",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "13",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "13",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "13",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "13",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "14",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "14",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "14",
+        "30"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "14",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "9",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "9",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "9",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "2",
+        "9",
+        "45"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "10",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "10",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "10",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "10",
+        "45"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "11",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "11",
+        "15"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "11",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "11",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "12",
+        "0"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "12",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "12",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "12",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "13",
+        "0"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "13",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "13",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "13",
+        "45"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "14",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "14",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "14",
+        "30"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "14",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "9",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "9",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "9",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "campus",
+        "3",
+        "9",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "10",
+        "0"
+      ],
+      "median": 4.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "10",
+        "15"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "10",
+        "30"
+      ],
+      "median": 6.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "10",
+        "45"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "11",
+        "0"
+      ],
+      "median": 4.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "11",
+        "15"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "11",
+        "30"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "11",
+        "45"
+      ],
+      "median": 4.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "12",
+        "0"
+      ],
+      "median": 4.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "12",
+        "15"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "12",
+        "30"
+      ],
+      "median": 5.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "12",
+        "45"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "13",
+        "0"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "13",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "13",
+        "30"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "13",
+        "45"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "14",
+        "0"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "14",
+        "15"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "14",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "14",
+        "45"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "9",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "9",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "9",
+        "30"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "1",
+        "9",
+        "45"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "10",
+        "0"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "10",
+        "15"
+      ],
+      "median": 3.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "10",
+        "30"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "10",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "11",
+        "0"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "11",
+        "15"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "11",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "11",
+        "45"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "12",
+        "0"
+      ],
+      "median": 4.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "12",
+        "15"
+      ],
+      "median": 4.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "12",
+        "30"
+      ],
+      "median": 4.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "12",
+        "45"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "13",
+        "0"
+      ],
+      "median": 3.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "13",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "13",
+        "30"
+      ],
+      "median": 2.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "13",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "14",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "14",
+        "15"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "14",
+        "30"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "14",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "9",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "9",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "9",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "2",
+        "9",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "10",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "10",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "10",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "10",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "11",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "11",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "11",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "11",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "12",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "12",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "12",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "12",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "13",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "13",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "13",
+        "30"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "13",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "14",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "14",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "14",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "14",
+        "45"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "9",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "9",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "9",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "food",
+        "3",
+        "9",
+        "45"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "10",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "10",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "10",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "10",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "11",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "11",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "11",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "11",
+        "45"
+      ],
+      "median": 2.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "12",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "12",
+        "15"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "12",
+        "30"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "12",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "13",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "13",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "13",
+        "30"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "13",
+        "45"
+      ],
+      "median": 1.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "14",
+        "0"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "14",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "14",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "14",
+        "45"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "9",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "9",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "9",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "1",
+        "9",
+        "45"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "10",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "10",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "10",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "10",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "11",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "11",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "11",
+        "30"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "11",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "12",
+        "0"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "12",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "12",
+        "30"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "12",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "13",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "13",
+        "15"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "13",
+        "30"
+      ],
+      "median": 0.5,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "13",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "14",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "14",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "14",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "14",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "9",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "9",
+        "15"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "9",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "2",
+        "9",
+        "45"
+      ],
+      "median": 1.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "10",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "10",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "10",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "10",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "11",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "11",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "11",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "11",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "12",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "12",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "12",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "12",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "13",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "13",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "13",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "13",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "14",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "14",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "14",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "14",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "9",
+        "0"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "9",
+        "15"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "9",
+        "30"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "domain_service_slot",
+        "salon",
+        "3",
+        "9",
+        "45"
+      ],
+      "median": 0.0,
+      "n": 6
+    },
+    {
+      "key": [
+        "global"
+      ],
+      "median": 1.0,
+      "n": 1728
+    }
+  ]
+}

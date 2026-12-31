@@ -1,0 +1,36 @@
+{
+  "name": "queuelens-local",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-12-08",
+  "durable_objects": {
+    "bindings": [
+      {
+        "name": "QUEUES",
+        "class_name": "Workspace"
+      },
+      {
+        "name": "RELEASE_GATE",
+        "class_name": "ReleaseGate"
+      }
+    ]
+  },
+  "migrations": [
+    {
+      "tag": "v1",
+      "new_sqlite_classes": [
+        "Workspace"
+      ]
+    },
+    {
+      "tag": "v2",
+      "new_sqlite_classes": [
+        "ReleaseGate"
+      ]
+    }
+  ],
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "name": "queuelens",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npm run build && wrangler dev --local --ip 127.0.0.1 --port 8771 --var PHASE1A_LOCAL:1",
+    "test": "node tests/mvp.mjs",
+    "build": "node scripts/build.mjs",
+    "test:browser": "node tests/access-browser.mjs",
+    "test:analytics": "node tests/analytics.mjs && node tests/analytics-runtime.mjs",
+    "test:analytics:browser": "node tests/analytics-browser.mjs",
+    "test:prediction": "node tests/prediction.mjs",
+    "test:operations": "node tests/operations.mjs",
+    "test:access": "node tests/access.mjs",
+    "test:operations:browser": "node tests/operations-browser.mjs",
+    "preview:local": "npm run build && node scripts/preview-local.mjs",
+    "test:staff": "node tests/staff-operations.mjs",
+    "test:staff:browser": "node tests/staff-operations-browser.mjs",
+    "test:planner": "node tests/planner.mjs",
+    "test:planner:browser": "node tests/planner-browser.mjs",
+    "test:usability": "node tests/usability-browser.mjs",
+    "test:release": "node tests/release.mjs",
+    "test:release:migration": "node tests/release-migration.mjs",
+    "test:live": "node tests/live-smoke.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "miniflare": "5.20261208.1",
+    "playwright": "1.66.0",
+    "wrangler": "4.173.1"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "overrides": {
+    "ws": "8.23.4"
+  }
+}

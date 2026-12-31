@@ -1,0 +1,4806 @@
+{
+  "eta": [
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.25,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.25,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 24.68879265133487,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 7.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 3.473,
+        "workload_wait_minutes": 2.723
+      },
+      "expected": 210.38902781296315,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 3.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 20.0,
+        "compatible_remaining_work_minutes": 1.5,
+        "workload_wait_minutes": 22.5
+      },
+      "expected": 1036.9689601094399,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 5.0,
+        "compatible_remaining_work_minutes": 3.6864,
+        "workload_wait_minutes": 9.6864
+      },
+      "expected": 428.3665134640601,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 4.2783,
+        "workload_wait_minutes": 1.2783
+      },
+      "expected": 92.46960072189259,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.5,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 4.25,
+        "workload_wait_minutes": 1.25
+      },
+      "expected": 92.46960072189259,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 2.75,
+        "workload_wait_minutes": 6.5
+      },
+      "expected": 396.4188339065041,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 2.008,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 8.0,
+        "compatible_remaining_work_minutes": 6.0118,
+        "workload_wait_minutes": 6.5
+      },
+      "expected": 443.1644760764379,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 4.4021,
+        "workload_wait_minutes": 1.5
+      },
+      "expected": 135.81464509994075,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.6076,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 2.5,
+        "workload_wait_minutes": 7.25
+      },
+      "expected": 428.1874082754236,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 2.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 9.0,
+        "compatible_remaining_work_minutes": 0.75,
+        "workload_wait_minutes": 6.75
+      },
+      "expected": 494.4298740425544,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.9149,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 2.0,
+        "workload_wait_minutes": 1.25
+      },
+      "expected": 104.83914205171942,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 7.25,
+        "workload_wait_minutes": 1.25
+      },
+      "expected": 95.02123482770509,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 4.4916,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 7.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 15.0,
+        "compatible_remaining_work_minutes": 5.8957,
+        "workload_wait_minutes": 18.8401
+      },
+      "expected": 644.8087375738278,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 7.0,
+        "waiting_service": 0.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 4.0,
+        "compatible_remaining_work_minutes": 3.5692,
+        "workload_wait_minutes": 13.5692
+      },
+      "expected": 699.0442844700175,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 2.5,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 12.7039,
+        "workload_wait_minutes": 6.3455
+      },
+      "expected": 287.62962384796174,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 7.6935,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 11.7909,
+        "workload_wait_minutes": 5.7909
+      },
+      "expected": 302.5738115963224,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 4.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 15.0,
+        "compatible_remaining_work_minutes": 13.6885,
+        "workload_wait_minutes": 23.5629
+      },
+      "expected": 776.5381825191985,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 1.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 8.0,
+        "compatible_remaining_work_minutes": 4.0,
+        "workload_wait_minutes": 18.0
+      },
+      "expected": 743.1407972836682,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 5.0,
+        "compatible_remaining_work_minutes": 4.494,
+        "workload_wait_minutes": 2.994
+      },
+      "expected": 226.97874769899948,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 10.6184,
+        "workload_wait_minutes": 3.3551
+      },
+      "expected": 203.52424753271768,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 3.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 12.0,
+        "compatible_remaining_work_minutes": 3.0,
+        "workload_wait_minutes": 7.5
+      },
+      "expected": 515.8139454612568,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.2367,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 5.8751,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 10.5253,
+        "workload_wait_minutes": 4.5253
+      },
+      "expected": 250.0090940905525,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.8711,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 1.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 18.0,
+        "compatible_remaining_work_minutes": 2.6829,
+        "workload_wait_minutes": 15.6829
+      },
+      "expected": 788.9783275371793,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 8.0,
+        "waiting_service": 2.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 12.0,
+        "compatible_remaining_work_minutes": 2.8632,
+        "workload_wait_minutes": 10.8632
+      },
+      "expected": 629.5161660037587,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 5.0,
+        "compatible_remaining_work_minutes": 11.4125,
+        "workload_wait_minutes": 2.6478
+      },
+      "expected": 190.5198459610239,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 14.0,
+        "compatible_remaining_work_minutes": 10.9841,
+        "workload_wait_minutes": 12.7341
+      },
+      "expected": 652.9456538160122,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 2.5,
+        "workload_wait_minutes": 14.0
+      },
+      "expected": 800.4406819965644,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 4.3552,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 7.213,
+        "workload_wait_minutes": 3.213
+      },
+      "expected": 174.33776602662405,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 6.3403,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.5,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 24.68879265133487,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 1.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 12.0,
+        "compatible_remaining_work_minutes": 3.2979,
+        "workload_wait_minutes": 9.2979
+      },
+      "expected": 535.9410092228676,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 7.5,
+        "workload_wait_minutes": 1.5
+      },
+      "expected": 135.81464509994075,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 2.25,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 26.78651971630884,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 14.0,
+        "compatible_remaining_work_minutes": 11.842,
+        "workload_wait_minutes": 16.3045
+      },
+      "expected": 778.6734920641463,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 8.4895,
+        "workload_wait_minutes": 1.5
+      },
+      "expected": 134.1359027836667,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 7.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 17.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 17.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 9.0,
+        "compatible_remaining_work_minutes": 19.2193,
+        "workload_wait_minutes": 14.9693
+      },
+      "expected": 769.3004091788031,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 17.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 9.0,
+        "compatible_remaining_work_minutes": 29.8245,
+        "workload_wait_minutes": 13.2104
+      },
+      "expected": 720.4666943741939,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 17.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 17.0,
+        "compatible_remaining_work_minutes": 5.0252,
+        "workload_wait_minutes": 5.0252
+      },
+      "expected": 449.7144220964213,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 24.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 12.0,
+        "compatible_remaining_work_minutes": 24.1934,
+        "workload_wait_minutes": 8.0747
+      },
+      "expected": 571.6670646937243,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 24.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 4.1825,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 20.0,
+        "waiting_service": 8.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 9.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 27.0,
+        "compatible_remaining_work_minutes": 0.75,
+        "workload_wait_minutes": 24.75
+      },
+      "expected": 1432.3323857833275,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 5.0,
+        "compatible_remaining_work_minutes": 2.1983,
+        "workload_wait_minutes": 6.4483
+      },
+      "expected": 370.9078940033446,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 7.0846,
+        "workload_wait_minutes": 2.8504
+      },
+      "expected": 183.30132382529467,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 3.6449,
+        "workload_wait_minutes": 2.1449
+      },
+      "expected": 172.6705100454335,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 3.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 7.9188,
+        "workload_wait_minutes": 7.9188
+      },
+      "expected": 494.1633123366324,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 5.5614,
+        "workload_wait_minutes": 1.4281
+      },
+      "expected": 131.97203230089863,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 11.6746,
+        "workload_wait_minutes": 5.0484
+      },
+      "expected": 306.3694928007098,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 2.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 18.0,
+        "compatible_remaining_work_minutes": 2.6362,
+        "workload_wait_minutes": 14.6362
+      },
+      "expected": 613.815710546222,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 7.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 10.0,
+        "compatible_remaining_work_minutes": 10.9577,
+        "workload_wait_minutes": 19.0
+      },
+      "expected": 697.0553780650239,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 15.2058,
+        "workload_wait_minutes": 6.0
+      },
+      "expected": 312.1750622365629,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 12.0,
+        "waiting_service": 5.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 36.0,
+        "compatible_remaining_work_minutes": 5.9493,
+        "workload_wait_minutes": 35.9493
+      },
+      "expected": 1247.4204434288679,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 10.0,
+        "compatible_remaining_work_minutes": 11.5,
+        "workload_wait_minutes": 10.0
+      },
+      "expected": 577.1833189506538,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 4.7534,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 7.6352,
+        "workload_wait_minutes": 6.0
+      },
+      "expected": 298.5735981954567,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 5.0,
+        "waiting_service": 1.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 12.0,
+        "compatible_remaining_work_minutes": 3.712,
+        "workload_wait_minutes": 9.712
+      },
+      "expected": 544.9476242382912,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 7.0,
+        "waiting_service": 3.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 8.0,
+        "compatible_remaining_work_minutes": 4.5,
+        "workload_wait_minutes": 15.25
+      },
+      "expected": 836.68533241609,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.7107,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 4.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 45.0,
+        "compatible_remaining_work_minutes": 1.0,
+        "workload_wait_minutes": 45.0
+      },
+      "expected": 1275.2068373996954,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.1567,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 17.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 17.0,
+        "compatible_remaining_work_minutes": 21.25,
+        "workload_wait_minutes": 21.25
+      },
+      "expected": 832.7816248461642,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 7.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 2.8516,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 5.6692,
+        "workload_wait_minutes": 0.8285
+      },
+      "expected": 86.6772308583367,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 2.15,
+        "workload_wait_minutes": 0.75
+      },
+      "expected": 82.6161685183902,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 8.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.75,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 5.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 1.9847,
+        "workload_wait_minutes": 3.9847
+      },
+      "expected": 240.60039104081113,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 8.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 4.5012,
+        "workload_wait_minutes": 1.5012
+      },
+      "expected": 152.80124053371938,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 3.0777,
+        "workload_wait_minutes": 3.75
+      },
+      "expected": 247.06350416886102,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 3.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 11.0,
+        "completions_service_prev_15m": 8.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 2.5179,
+        "workload_wait_minutes": 4.7679
+      },
+      "expected": 377.9558314343985,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 7.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 5.0,
+        "compatible_remaining_work_minutes": 4.5272,
+        "workload_wait_minutes": 3.7772
+      },
+      "expected": 273.5459089348343,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 3.4001,
+        "workload_wait_minutes": 0.75
+      },
+      "expected": 81.64613646366853,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 8.0,
+        "waiting_service": 6.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 13.0,
+        "completions_service_prev_15m": 9.0,
+        "baseline_wait_minutes": 11.0,
+        "compatible_remaining_work_minutes": 3.5133,
+        "workload_wait_minutes": 9.75
+      },
+      "expected": 565.1147091854913,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 13.0,
+        "waiting_service": 9.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 12.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 15.0,
+        "compatible_remaining_work_minutes": 1.75,
+        "workload_wait_minutes": 15.75
+      },
+      "expected": 779.9940261403109,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 8.0,
+        "waiting_service": 5.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 9.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 9.0,
+        "compatible_remaining_work_minutes": 2.6368,
+        "workload_wait_minutes": 9.75
+      },
+      "expected": 569.326217634112,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 10.0,
+        "waiting_service": 10.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 12.0,
+        "completions_service_prev_15m": 8.0,
+        "baseline_wait_minutes": 17.0,
+        "compatible_remaining_work_minutes": 1.75,
+        "workload_wait_minutes": 15.75
+      },
+      "expected": 754.6974394351816,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 2.8518,
+        "workload_wait_minutes": 1.0
+      },
+      "expected": 87.47838845063583,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.5792,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 8.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 2.7253,
+        "workload_wait_minutes": 1.25
+      },
+      "expected": 99.97883912998529,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 2.25,
+        "workload_wait_minutes": 1.0
+      },
+      "expected": 98.38870712830554,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 3.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 10.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 3.697,
+        "workload_wait_minutes": 5.947
+      },
+      "expected": 389.7649163569738,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.7299,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 5.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 5.7466,
+        "workload_wait_minutes": 3.2765
+      },
+      "expected": 199.0102557258019,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 4.259,
+        "workload_wait_minutes": 9.259
+      },
+      "expected": 477.5035228127861,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 5.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 11.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 9.0,
+        "compatible_remaining_work_minutes": 4.9462,
+        "workload_wait_minutes": 9.5143
+      },
+      "expected": 570.7745664134617,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 20.0,
+        "waiting_service": 13.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 16.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 42.0,
+        "compatible_remaining_work_minutes": 0.75,
+        "workload_wait_minutes": 39.75
+      },
+      "expected": 1295.1156820261454,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 6.7835,
+        "workload_wait_minutes": 2.5761
+      },
+      "expected": 204.39189460968814,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 12.0,
+        "waiting_service": 9.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 13.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 15.0,
+        "compatible_remaining_work_minutes": 1.5,
+        "workload_wait_minutes": 12.75
+      },
+      "expected": 651.3555563334561,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 12.0,
+        "waiting_service": 6.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 11.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 21.0,
+        "compatible_remaining_work_minutes": 0.75,
+        "workload_wait_minutes": 18.75
+      },
+      "expected": 1029.224604983969,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 9.0,
+        "completions_service_prev_15m": 8.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 4.5286,
+        "workload_wait_minutes": 2.7232
+      },
+      "expected": 237.77281302812565,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 9.0,
+        "waiting_service": 7.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 8.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 12.0,
+        "compatible_remaining_work_minutes": 2.0232,
+        "workload_wait_minutes": 10.2732
+      },
+      "expected": 688.0064674538579,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 9.9568,
+        "workload_wait_minutes": 4.9568
+      },
+      "expected": 344.033342729684,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 5.1089,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 7.6891,
+        "workload_wait_minutes": 8.7888
+      },
+      "expected": 449.6045905626654,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.75,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 3.5222,
+        "workload_wait_minutes": 1.5
+      },
+      "expected": 157.400176551473,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 5.7093,
+        "workload_wait_minutes": 2.1038
+      },
+      "expected": 143.19370006894596,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.9272,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 26.551181338047375,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 6.9197,
+        "workload_wait_minutes": 6.25
+      },
+      "expected": 328.38510194794844,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 2.4109,
+        "workload_wait_minutes": 0.75
+      },
+      "expected": 82.6161685183902,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 5.0,
+        "waiting_service": 1.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 10.0,
+        "compatible_remaining_work_minutes": 4.8589,
+        "workload_wait_minutes": 27.8589
+      },
+      "expected": 964.7856551820248,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 5.0,
+        "waiting_service": 4.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 13.0,
+        "compatible_remaining_work_minutes": 2.75,
+        "workload_wait_minutes": 11.5
+      },
+      "expected": 659.5240071199861,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 5.6051,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 2.7557,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 7.0,
+        "waiting_service": 3.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 8.0,
+        "compatible_remaining_work_minutes": 5.0,
+        "workload_wait_minutes": 20.5
+      },
+      "expected": 891.7269208248009,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 4.0,
+        "compatible_remaining_work_minutes": 4.5093,
+        "workload_wait_minutes": 5.0
+      },
+      "expected": 356.49655176440666,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 4.0,
+        "compatible_remaining_work_minutes": 3.2806,
+        "workload_wait_minutes": 3.2806
+      },
+      "expected": 227.71981603949766,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 4.0,
+        "compatible_remaining_work_minutes": 6.8638,
+        "workload_wait_minutes": 4.6922
+      },
+      "expected": 327.6557149266174,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 7.388,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 10.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 4.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 15.0,
+        "compatible_remaining_work_minutes": 5.837,
+        "workload_wait_minutes": 13.9578
+      },
+      "expected": 618.7256843705395,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 4.4393,
+        "workload_wait_minutes": 7.9393
+      },
+      "expected": 482.6653438869332,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 2.25,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 9.0,
+        "compatible_remaining_work_minutes": 3.25,
+        "workload_wait_minutes": 8.25
+      },
+      "expected": 541.4645246475759,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 0.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 5.0,
+        "compatible_remaining_work_minutes": 5.4204,
+        "workload_wait_minutes": 1.5
+      },
+      "expected": 164.80168373806626,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 4.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 23.0,
+        "compatible_remaining_work_minutes": 4.2441,
+        "workload_wait_minutes": 19.9941
+      },
+      "expected": 1024.1746839786497,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 4.4067,
+        "workload_wait_minutes": 2.9067
+      },
+      "expected": 274.6666032455329,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 9.0,
+        "waiting_service": 5.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 27.0,
+        "compatible_remaining_work_minutes": 8.782,
+        "workload_wait_minutes": 32.532
+      },
+      "expected": 1351.0105145590821,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 6.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.5,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.657698256666674,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 3.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 8.0,
+        "compatible_remaining_work_minutes": 4.5,
+        "workload_wait_minutes": 20.25
+      },
+      "expected": 907.5166760077536,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 5.0,
+        "compatible_remaining_work_minutes": 9.5263,
+        "workload_wait_minutes": 1.5
+      },
+      "expected": 143.16758215394236,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 14.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 4.9034,
+        "workload_wait_minutes": 34.4196
+      },
+      "expected": 1370.2033490606807,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 9.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.5739,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 6.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 17.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 60.0,
+        "compatible_remaining_work_minutes": 8.5,
+        "workload_wait_minutes": 55.25
+      },
+      "expected": 1264.7123773148985,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 24.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 12.0,
+        "compatible_remaining_work_minutes": 23.0794,
+        "workload_wait_minutes": 4.25
+      },
+      "expected": 508.4505166800473,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 17.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 0.0,
+        "baseline_wait_minutes": 9.0,
+        "compatible_remaining_work_minutes": 29.2825,
+        "workload_wait_minutes": 13.5149
+      },
+      "expected": 737.0343748738342,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 1.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 17.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 17.0,
+        "compatible_remaining_work_minutes": 23.8418,
+        "workload_wait_minutes": 19.5918
+      },
+      "expected": 852.5742570915597,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 8.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 7.0,
+        "completions_service_prev_15m": 10.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 1.8544,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 3.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 1.5,
+        "workload_wait_minutes": 3.75
+      },
+      "expected": 335.1956276199077,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 5.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.75,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 31.623629251266667,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 8.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 6.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 5.0,
+        "compatible_remaining_work_minutes": 5.3431,
+        "workload_wait_minutes": 8.5752
+      },
+      "expected": 480.85650233152666,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 6.0,
+        "waiting_service": 4.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 10.0,
+        "compatible_remaining_work_minutes": 7.2345,
+        "workload_wait_minutes": 11.5207
+      },
+      "expected": 644.3485954530878,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 2.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 8.0209,
+        "workload_wait_minutes": 3.8838
+      },
+      "expected": 173.95947140785833,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.2162,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 26.83508984890045,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 4.454,
+        "workload_wait_minutes": 1.5936
+      },
+      "expected": 134.99375255684242,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 8.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 2.8147,
+        "workload_wait_minutes": 0.8243
+      },
+      "expected": 89.15537487176123,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 3.966,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 4.0,
+        "waiting_service": 4.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 10.0,
+        "completions_service_prev_15m": 6.0,
+        "baseline_wait_minutes": 8.0,
+        "compatible_remaining_work_minutes": 3.75,
+        "workload_wait_minutes": 6.75
+      },
+      "expected": 438.38043014830737,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 3.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 4.0,
+        "compatible_remaining_work_minutes": 5.0122,
+        "workload_wait_minutes": 7.5223
+      },
+      "expected": 421.6252112278651,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 5.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 2.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 4.0,
+        "compatible_remaining_work_minutes": 3.1584,
+        "workload_wait_minutes": 5.25
+      },
+      "expected": 350.0334386363567,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 1.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 19.609128124075067,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 7.0,
+        "waiting_service": 6.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 12.0,
+        "completions_service_prev_15m": 4.0,
+        "baseline_wait_minutes": 21.0,
+        "compatible_remaining_work_minutes": 1.7535,
+        "workload_wait_minutes": 19.7535
+      },
+      "expected": 948.2281492133792,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 7.0,
+        "waiting_service": 2.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 3.0,
+        "completions_service_prev_15m": 1.0,
+        "baseline_wait_minutes": 6.0,
+        "compatible_remaining_work_minutes": 3.1297,
+        "workload_wait_minutes": 8.1297
+      },
+      "expected": 528.0412159161891,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 2.0,
+        "compatible_busy": 0.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 5.0,
+        "completions_service_prev_15m": 5.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.0,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 7.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 4.0,
+        "arrivals_service_prev_15m": 4.0,
+        "completions_service_prev_15m": 3.0,
+        "baseline_wait_minutes": 2.0,
+        "compatible_remaining_work_minutes": 7.6217,
+        "workload_wait_minutes": 4.0
+      },
+      "expected": 206.5817511777782,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 21.0,
+        "waiting_service": 18.0,
+        "compatible_open": 1.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 23.0,
+        "completions_service_prev_15m": 10.0,
+        "baseline_wait_minutes": 57.0,
+        "compatible_remaining_work_minutes": 1.1362,
+        "workload_wait_minutes": 55.1362
+      },
+      "expected": 1311.1650087798948,
+      "supported": false
+    },
+    {
+      "features": {
+        "waiting_total": 2.0,
+        "waiting_service": 1.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 0.0,
+        "compatible_busy": 2.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 9.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 3.0,
+        "compatible_remaining_work_minutes": 4.6572,
+        "workload_wait_minutes": 3.2417
+      },
+      "expected": 246.7872801980635,
+      "supported": true
+    },
+    {
+      "features": {
+        "waiting_total": 0.0,
+        "waiting_service": 0.0,
+        "compatible_open": 2.0,
+        "compatible_idle": 1.0,
+        "compatible_busy": 1.0,
+        "configured_service_minutes": 3.0,
+        "arrivals_service_prev_15m": 7.0,
+        "completions_service_prev_15m": 7.0,
+        "baseline_wait_minutes": 0.0,
+        "compatible_remaining_work_minutes": 0.75,
+        "workload_wait_minutes": 0.0
+      },
+      "expected": 18.687666201945003,
+      "supported": true
+    }
+  ],
+  "demand": [
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1546254352255492,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7403621797496216,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 3.75
+      },
+      "expected": 2.8088870066575633,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 3.25
+      },
+      "expected": 2.377380548683734,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 3.75
+      },
+      "expected": 2.716473460049477,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 6.0,
+        "rolling4_arrivals": 5.25
+      },
+      "expected": 4.41871960614272,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.316404258939956,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.2787830782082819,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1546254352255492,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7856037219659457,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5629221378737399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 3.0
+      },
+      "expected": 2.1673285092453294,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4299082398762843,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4299082398762843,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.0041453248947874,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.9461207133412999,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4100951527961598,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 3.0
+      },
+      "expected": 2.1673285092453294,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.5
+      },
+      "expected": 0.6665725743805713,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1546254352255492,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4498842078365222,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.5
+      },
+      "expected": 0.6665725743805713,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4299082398762843,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1370569605512344,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.0041453248947874,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7626067710032878,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.8982721828500533,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.03723242045971,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4299082398762843,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4100951527961598,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.2787830782082819,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7403621797496216,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.5910557747607568,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7180177003954449,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.297516665350214,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 0.9878038412158039,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7917062269914048,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.2787830782082819,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1723383381056065,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5629221378737399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.5910557747607568,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.2787830782082819,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4498842078365222,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.9105292495971984,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1723383381056065,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.0
+      },
+      "expected": 0.4777675961099359,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 0.9878038412158039,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5629221378737399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.5
+      },
+      "expected": 0.6802732564898399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.0
+      },
+      "expected": 0.4777675961099359,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7403621797496216,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 3.25
+      },
+      "expected": 2.2685660084460793,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 7.0,
+        "rolling4_arrivals": 7.75
+      },
+      "expected": 9.214329738245311,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7917062269914048,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1370569605512344,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 4.25
+      },
+      "expected": 3.2955243036319573,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1546254352255492,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.6123565162004607,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.316404258939956,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.5910557747607568,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4299082398762843,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7403621797496216,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.5
+      },
+      "expected": 0.6802732564898399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.0041453248947874,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 6.0,
+        "rolling4_arrivals": 5.0
+      },
+      "expected": 4.081708988592164,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.0041453248947874,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.6123565162004607,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7403621797496216,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 7.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.827952530157659,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 3.0
+      },
+      "expected": 2.1158872990925595,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.2787830782082819,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.370952319685773,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 3.75
+      },
+      "expected": 2.7470261177773274,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7856037219659457,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.03723242045971,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1546254352255492,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.316404258939956,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 6.0,
+        "rolling4_arrivals": 4.75
+      },
+      "expected": 3.765658332913975,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7917062269914048,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.9105292495971984,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 8.5
+      },
+      "expected": 11.58872963242526,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7917062269914048,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.808503817445577,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 8.0,
+        "rolling4_arrivals": 6.0
+      },
+      "expected": 5.463175869532934,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.5
+      },
+      "expected": 0.6802732564898399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 8.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.8048938529537306,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 9.0,
+        "rolling4_arrivals": 8.25
+      },
+      "expected": 10.425422808410177,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 10.5
+      },
+      "expected": 20.21449480986298,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4299082398762843,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 7.0,
+        "rolling4_arrivals": 5.5
+      },
+      "expected": 4.730966664626264,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5629221378737399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7628903502392665,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 9.0,
+        "rolling4_arrivals": 5.75
+      },
+      "expected": 5.011784457348744,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4498842078365222,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 4.5
+      },
+      "expected": 3.580396440450537,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 6.0,
+        "rolling4_arrivals": 8.75
+      },
+      "expected": 12.314139707770996,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 11.0,
+        "rolling4_arrivals": 10.25
+      },
+      "expected": 17.786938554687985,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1196317364379387,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.0206211498419044,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 5.25
+      },
+      "expected": 4.463266213895832,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.0206211498419044,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.8982721828500533,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 6.0
+      },
+      "expected": 5.623888709507684,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.5
+      },
+      "expected": 0.6665725743805713,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.9220985114803102,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.0206211498419044,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.5910557747607568,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.5489739243186706,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 3.0
+      },
+      "expected": 2.090480847369132,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.9461207133412999,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.5910557747607568,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 5.25
+      },
+      "expected": 4.508179033670701,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7917062269914048,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.25
+      },
+      "expected": 1.5910557747607568,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.4498842078365222,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8641748201942903,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.9461207133412999,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1546254352255492,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1723383381056065,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1546254352255492,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 1.75
+      },
+      "expected": 1.2602022417699668,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7482347544518795,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 3.75
+      },
+      "expected": 2.7470261177773274,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7628903502392665,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7917062269914048,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7628903502392665,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 4.25
+      },
+      "expected": 3.2604992785359537,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1546254352255492,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7628903502392665,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 2.75
+      },
+      "expected": 1.8746401303312163,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7628903502392665,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 3.0
+      },
+      "expected": 2.0652815558306585,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 2.0
+      },
+      "expected": 1.3904436184912399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 3.0
+      },
+      "expected": 2.090480847369132,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.5
+      },
+      "expected": 0.6802732564898399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.0
+      },
+      "expected": 0.4777675961099359,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 4.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 0.9715956034075235,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.5
+      },
+      "expected": 0.6802732564898399,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.0
+      },
+      "expected": 0.4777675961099359,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7626067710032878,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.25
+      },
+      "expected": 0.5757707228689093,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7917062269914048,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7626067710032878,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7628903502392665,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.25
+      },
+      "expected": 1.0206211498419044,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 0.75
+      },
+      "expected": 0.7770969380829522,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.5
+      },
+      "expected": 1.1370569605512344,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 5.0,
+        "rolling4_arrivals": 6.25
+      },
+      "expected": 6.063174160443315,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 1.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8949510965747116,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 3.0
+      },
+      "expected": 2.1158872990925595,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 5.25
+      },
+      "expected": 4.599115376365977,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 14.0,
+        "rolling4_arrivals": 10.25
+      },
+      "expected": 17.331118358732507,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 3.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8641748201942903,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 2.5
+      },
+      "expected": 1.7628903502392665,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 8.0
+      },
+      "expected": 10.346846607627045,
+      "supported": false
+    },
+    {
+      "features": {
+        "lag1_arrivals": 2.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.8794999653456066,
+      "supported": true
+    },
+    {
+      "features": {
+        "lag1_arrivals": 0.0,
+        "rolling4_arrivals": 1.0
+      },
+      "expected": 0.9105292495971984,
+      "supported": true
+    }
+  ]
+}

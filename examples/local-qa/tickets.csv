@@ -1,0 +1,4 @@
+dataset_kind,workspace_id,ticket_number,service_id,service_name,counter_id,counter_name,source,status,joined_at,called_at,started_at,ended_at,wait_seconds,service_seconds
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","1","1","Student services","1","Counter 1","WALK_IN","COMPLETED","2026-12-31T01:13:13.368Z","2026-12-31T01:13:13.388Z","2026-12-31T01:13:13.415Z","2026-12-31T01:13:13.438Z","0.047","0.023"
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","2","2","Admissions","1","Counter 1","WALK_IN","COMPLETED","2026-12-31T01:13:13.460Z","2026-12-31T01:13:13.478Z","2026-12-31T01:13:13.493Z","2026-12-31T01:13:13.509Z","0.033","0.016"
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","3","1","Student services","1","Counter 1","WALK_IN","NO_SHOW","2026-12-31T01:13:13.525Z","2026-12-31T01:13:13.539Z",,"2026-12-31T01:13:13.553Z",,

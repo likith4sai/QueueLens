@@ -1,0 +1,116 @@
+{
+  "transport": "Browser UI intercepted HTTPS routed to actual local Worker; WebSocket fallback forced",
+  "results": [
+    {
+      "id": "direct-health",
+      "status": "PASS",
+      "evidence": "Chromium reached actual Miniflare HTTP health endpoint; full Wrangler/asset connectivity still not tested."
+    },
+    {
+      "id": "onboarding-basic",
+      "status": "PASS",
+      "evidence": "Workspace created through template UI; manager session persisted within the current tab."
+    },
+    {
+      "id": "owner-recovery",
+      "status": "GAP",
+      "evidence": "Fresh tab in same browser context opens create-workspace screen; no login/recovery UI. Manager and staff long-lived credentials co-reside in sessionStorage."
+    },
+    {
+      "id": "public-share",
+      "status": "PASS",
+      "evidence": "Permanent workspace ID join URL, separate public display URL, QR visible without manager token in shared URLs."
+    },
+    {
+      "id": "guest-join-reload",
+      "status": "PASS",
+      "evidence": "Mobile anonymous external join, ticket number and same-tab reload recovery."
+    },
+    {
+      "id": "guest-recovery",
+      "status": "GAP",
+      "evidence": "New tab with the same join URL has no ticket recovery; original ticket remains on the queue. No persistent cross-tab ticket or recovery code."
+    },
+    {
+      "id": "customer-staff-display",
+      "status": "PASS",
+      "evidence": "Independent browser contexts: join, called, start, complete and public display updated through polling fallback. No WebSocket browser delivery claim."
+    },
+    {
+      "id": "ambiguous-command-retry",
+      "status": "GAP",
+      "evidence": "Lost successful walk-in response followed by Staff Issue retry produced two WAITING tickets; UI generates new command key each attempt."
+    },
+    {
+      "id": "analytics-prediction-export",
+      "status": "PASS",
+      "evidence": "Recorded real local event history, rendered prediction evidence, and exported one labeled ETA row."
+    },
+    {
+      "id": "operations-lab",
+      "status": "PASS",
+      "evidence": "Scenario controls and evidence-gated recommendation rendered; precomputed benchmark, not custom live simulation."
+    },
+    {
+      "id": "browser-errors-width",
+      "status": "PASS",
+      "evidence": "No manager page JavaScript errors; mobile guest page fit viewport."
+    },
+    {
+      "id": "role-workspace-isolation",
+      "status": "PASS",
+      "evidence": "Other workspace manager and staff event/config requests denied."
+    },
+    {
+      "id": "join-no-capacity",
+      "status": "GAP",
+      "evidence": "Join accepted while every compatible counter closed; ETA null, position zero. Current customer UI still displays approaching-turn notice."
+    },
+    {
+      "id": "guest-retry",
+      "status": "PASS",
+      "evidence": "Identical credential replay returns original guest ticket."
+    },
+    {
+      "id": "public-scope",
+      "status": "PASS",
+      "evidence": "Public endpoint did not reveal waiting-ticket identities or manager credential."
+    },
+    {
+      "id": "transaction-idempotence",
+      "status": "PASS",
+      "evidence": "Concurrent call disallowed duplicate assignment; same command key returns original result; foreign guest cancellation denied."
+    },
+    {
+      "id": "ws-origin",
+      "status": "GAP",
+      "evidence": "Authenticated local WebSocket accepted an explicitly unrelated Origin; no origin policy enforced. Credential is still required for private scope."
+    },
+    {
+      "id": "validation-prototype-key",
+      "status": "GAP",
+      "evidence": "Invalid inherited preset name returned HTTP 500 (expected controlled 400)."
+    },
+    {
+      "id": "staff-exceptions",
+      "status": "GAP",
+      "evidence": "Recall and transfer actions rejected (HTTP 403, 403). Source inspection: no service disable/archive, operating hours or drain-on-break workflow."
+    },
+    {
+      "id": "event-replay",
+      "status": "PASS",
+      "evidence": "Revision-pinned replay reconstructed local history after edge-case operations."
+    },
+    {
+      "id": "model-replay",
+      "status": "PASS",
+      "evidence": "384 locked Python/JS parity cases; max abs difference 7.105427357601002e-15; original reported evaluation left intact."
+    },
+    {
+      "id": "direct-wrangler-browser",
+      "status": "BLOCKED",
+      "evidence": "Bounded direct local Wrangler browser probe could not complete: page.goto: net::ERR_CONNECTION_TIMED_OUT at http://127.0.0.1:8771/"
+    }
+  ],
+  "diagnostic_note": "First integrated diagnostic stopped at incorrect expected rejection code for unsupported staff action; corrected diagnostic and verified remaining checks separately, without rerunning earlier browser steps."
+}

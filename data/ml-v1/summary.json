@@ -1,0 +1,27 @@
+{
+  "dataset_kind": "SIMULATED",
+  "audit_runs": 30,
+  "audit_joins": 4354,
+  "tasks": {
+    "eta": {
+      "selected": "boost_d3",
+      "research_gate_passed": true,
+      "strongest_baseline": "queue_depth",
+      "model_mae": 104.79497240076167,
+      "baseline_mae": 149.372630804077,
+      "n": 3532,
+      "coverage": 1.0,
+      "relative_mae_improvement": 0.2984325720404908
+    },
+    "demand": {
+      "selected": "log_ridge",
+      "research_gate_passed": false,
+      "strongest_baseline": "rolling4",
+      "model_mae": 1.427957312040612,
+      "baseline_mae": 1.3051515151515152,
+      "n": 1650,
+      "coverage": 0.7746478873239436,
+      "relative_mae_improvement": -0.09409313437056399
+    }
+  }
+}

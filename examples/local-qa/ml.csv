@@ -1,0 +1,3 @@
+dataset_kind,workspace_id,ticket_number,join_revision,joined_at,service_id,source,utc_hour,utc_weekday,waiting_total,waiting_service,compatible_open,compatible_idle,compatible_busy,configured_service_minutes,target_wait_minutes,arrivals_service_prev_15m,completions_service_prev_15m,baseline_wait_minutes,label_available_at,wait_seconds
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","1","2","2026-12-31T01:13:13.368Z","1","WALK_IN","1","4","0","0","2","2","0","5","15","0","0","0","2026-12-31T01:13:13.415Z","0.047"
+"LOCAL_DEMO","410ab656-f708-4e6c-881c-ea3ae8d8f93c","2","6","2026-12-31T01:13:13.460Z","2","WALK_IN","1","4","0","0","2","2","0","5","15","0","0","0","2026-12-31T01:13:13.493Z","0.033"

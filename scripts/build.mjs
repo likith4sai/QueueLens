@@ -1,0 +1,3 @@
+import {createRequire} from "node:module";import {resolve,dirname} from "node:path";import {fileURLToPath} from "node:url";
+const require=createRequire(import.meta.url), nm=process.env.QL_NODE_MODULES, esbuild=require(nm?resolve(nm,"esbuild"):"esbuild");
+const root=resolve(dirname(fileURLToPath(import.meta.url)),"..");await esbuild.build({entryPoints:[resolve(root,"web/app.jsx")],bundle:true,minify:true,format:"esm",target:"es2020",outfile:resolve(root,"public/app.js"),nodePaths:nm?[nm]:[],define:{"process.env.NODE_ENV":'"production"'}});await esbuild.build({entryPoints:[resolve(root,"web/planner-worker.mjs")],bundle:true,minify:true,format:"esm",target:"es2020",outfile:resolve(root,"public/planner-worker.js")});console.log("Frontend and planner worker built");
